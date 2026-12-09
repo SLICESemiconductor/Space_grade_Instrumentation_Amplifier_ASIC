@@ -1,0 +1,3 @@
+ngspice vlnggen dig_top_verilog/sunrise_digital_top.v dig_top_verilog/top_wrapper.v dig_top_verilog/reclocking.v dig_top_verilog/synchronizer.v dig_top_verilog/mux.v dig_top_verilog/reg_bank.v dig_top_verilog/spi_peripheral.v dig_top_verilog/falling_edge_detector.v dig_top_verilog/rising_edge_detector.v dig_top_verilog/i2c_peripheral.v -- -sv -Wno-WIDTHEXPAND -Wno-WIDTHTRUNC
+
+ngspice vlnggen dig_top/sunrise_digital_top.sv dig_top/top_wrapper.sv dig_top/reclocking.sv dig_top/synchronizer.sv dig_top/mux.sv dig_top/reg_bank.sv dig_top/spi_peripheral.sv dig_top/falling_edge_detector.sv dig_top/rising_edge_detector.sv dig_top/i2c_peripheral.sv -- -sv -Wno-WIDTHEXPAND -Wno-WIDTHTRUNC
