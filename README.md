@@ -5,6 +5,7 @@ This project develops an instrumentation amplifier (INA) with programmable gain 
 Specifically, the project was executed using an industry standard approach of setting 4 clear milestones and closing each one out with an official documented design review. These milestones are as follows:
 
 Design_Review_1: Feasibility
+
 Design_Review_2: Schematic freeze
 Design_Reveiw_3: Layout freeze
 Design_Review_4: Top level integration and tapeout
