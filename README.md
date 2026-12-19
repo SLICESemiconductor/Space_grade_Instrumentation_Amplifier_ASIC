@@ -7,8 +7,11 @@ Specifically, the project was executed using an industry standard approach of se
 Design_Review_1: Feasibility
 
 Design_Review_2: Schematic freeze
+
 Design_Reveiw_3: Layout freeze
+
 Design_Review_4: Top level integration and tapeout
+
 
 Folders for each design review contain all relevant documentation detailing theory / models / schematics / layouts / testbenches and of course, open source tools used. 
 
